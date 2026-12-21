@@ -39,14 +39,6 @@ Film-Festival-Telegram-Bot/
 ├── setup_tables.py            # Optional setup for an empty database
 ├── check_connection.py        # Test database connectivity
 ├── requirements.txt           # Python dependencies
-├── .env.example               # Safe configuration template
-├── .gitignore                 # Excludes secrets and local files
-├── sql/
-│   ├── optional_create_tables.sql
-│   └── demo_queries.sql
-├── tests/
-│   ├── test_bot_flow.py
-│   └── test_contract.py
 └── README.md
 ```
 
