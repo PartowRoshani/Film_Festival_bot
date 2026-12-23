@@ -24,8 +24,7 @@ if not all((BOT_TOKEN, ADMIN_USERNAME, ADMIN_PASSWORD)):
     raise RuntimeError("Set BOT_TOKEN, ADMIN_USERNAME and ADMIN_PASSWORD in .env first.")
 
 bot = telebot.TeleBot(BOT_TOKEN, threaded=False)
-user_sessions = set()  # Local demo: logins reset when process restarts.
-
+user_sessions = set() 
 BTN_LOGIN = "🔐 ورود به سیستم"
 BTN_DIRECTORS = "👤 نمایش کارگردان‌ها"
 BTN_FILMS = "🎬 نمایش فیلم‌ها"
