@@ -1,4 +1,3 @@
-"""Test the Phase IV PostgreSQL connection without a Telegram token."""
 import psycopg2
 import database
 
